@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tejal's Resume</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="resume">
+    <header>
+      <h1>Tejal</h1>
+      <p>Web Developer | Frontend Designer | Tech Enthusiast</p>
+      <p>Email: tejal@example.com | Phone: +91-9876543210</p>
+    </header>
+
+    <section class="section">
+      <h2>Summary</h2>
+      <p>Creative and detail-oriented web developer with a passion for designing beautiful and responsive user interfaces. Skilled in HTML, CSS, and JavaScript with a focus on creating seamless user experiences.</p>
+    </section>
+
+    <section class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5, CSS3, JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>Git & GitHub</li>
+        <li>Basic React.js</li>
+        <li>UI/UX Principles</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Computer Science</strong><br>
+      XYZ University, 2021 – 2024</p>
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+      <p><strong>Portfolio Website</strong><br>
+      Built a personal portfolio using HTML, CSS, and JavaScript to showcase my projects and skills.</p>
+
+      <p><strong>Responsive Resume</strong><br>
+      Created a resume layout using only HTML and CSS with a responsive design.</p>
+    </section>
+
+    <section class="section">
+      <h2>Contact</h2>
+      <p>LinkedIn: linkedin.com/in/tejal</p>
+      <p>GitHub: github.com/tejal</p>
+    </section>
+  </div>
+</body>
+</html>
